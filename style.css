@@ -1,0 +1,57 @@
+header{
+    text-align: center;
+    color: rgb(65, 39, 26);
+    background-color: green;
+    border-color: rgb(117, 53, 33) ;
+    border-width: 10px;
+    border-style: double;
+    font-size: 25px;
+}
+body{
+    margin: 0;
+}
+#about-page{
+    background-color: rgb(105, 105, 105);
+    border-color: rgb(160, 160, 160);
+    border-width: 5px;
+    border-style: dashed;
+    color: white;
+    padding: 10px 20px 10px 20px;
+}
+#about-page-list{
+    list-style: none;
+    text-align: center;
+}
+#about-game{
+    background-color: rgb(97, 7, 7);
+    border-color: rgb(202, 80, 42);
+    border-width: 5px;
+    border-style: dashed;
+    color: rgb(216, 205, 103);
+    padding: 10px 20px 10px 20px;
+}
+section img{
+    display: block;
+    margin: auto;
+}
+.utilities{
+    background-color: rgb(49, 48, 48);
+    border-color: rgb(71, 71, 71);
+    border-width: 5px;
+    border-style: dotted;
+    color: rgb(74, 155, 74);
+    padding: 10px 20px 10px 20px;
+}
+.utilities a{
+    text-decoration: none;
+    color: red;
+}
+#image{
+    
+    background-color: rgb(255, 253, 164);
+    border-color: rgb(107, 54, 100);
+    border-width: 20px;
+    border-style: dotted;
+    color: rgb(216, 205, 103);
+    padding: 10px 20px 10px 20px;
+}
